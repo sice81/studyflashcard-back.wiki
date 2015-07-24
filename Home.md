@@ -1,4 +1,3 @@
-Welcome to the studyflashcard-back wiki!
 [[개발환경]]
 
 [[API URL 스펙]]
