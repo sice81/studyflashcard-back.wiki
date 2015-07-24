@@ -39,7 +39,7 @@ docData : 문서 데이터 (JSON 문자열)
 
 ## 1. 카드 리스트 가져오기 - /users/{userId}/cardpacks [GET]
 
-### Response Body
+### Response Body (JSON)
 ```
 [
 {
