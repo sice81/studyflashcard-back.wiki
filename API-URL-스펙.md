@@ -33,6 +33,10 @@ cardpackName : 카드팩명
 docData : 문서 데이터 (JSON 문자열)
 ```
 
+### Response Status
+
+201 : Created (생성됨)
+
 ## 1. 카드 리스트 가져오기 - /users/{userId}/cardpacks [GET]
 
 ## 1. 카드 팩 정보 가져오기- /users/{userId}/cardpacks/{cardpackId} [GET]
