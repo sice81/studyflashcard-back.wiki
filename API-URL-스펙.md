@@ -1,4 +1,10 @@
-# auth - /api/auth
+# 인증관련
+
+request의 parameter 'accessToken' 또는 header 'x-session-token'에 발급받은 액세스토큰을 입력해야 한다.
+액세스토큰이 만료된 경우 status 401(Unauthorized)을 리턴한다. 
+(추후 토큰 탈취를 대비해 발급자 IP와 요청자 IP를 비교하는 로직도 추가할 예정 **TODO**)
+
+# AUTH - /api/auth
 
 ## 1. 페이스북 인증 - /api/auth/facebook [POST]
 
