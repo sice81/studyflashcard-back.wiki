@@ -6,17 +6,20 @@
 
 ### Request Parameter
 
+```
 accessToken : 페이스북 엑세스 토큰
-
 userId : 페이스북 유저 아이디
+```
 
 ### Response Body (JSON)
 
+
+```
 result : 결과 (true/false)
-
 accessToken : 액세스 토큰 (API)
-
 userId : 유저 아이디 (API)
+```
+
 
 
 # APP - /api/app/v1
