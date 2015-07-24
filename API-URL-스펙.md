@@ -37,7 +37,7 @@ docData : 문서 데이터 (JSON 문자열)
 
 201 : Created (생성됨)
 
-## 1. 카드 리스트 가져오기 - /users/{userId}/cardpacks [GET]
+## 1. 카드팩 리스트 가져오기 - /users/{userId}/cardpacks [GET]
 
 ### Response Body (JSON)
 ```
