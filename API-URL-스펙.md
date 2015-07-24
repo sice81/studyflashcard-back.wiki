@@ -1,6 +1,6 @@
 # auth - /api/auth
 
-## 페이스북 인증 - /api/auth/facebook [POST]
+## 1. 페이스북 인증 - /api/auth/facebook [POST]
 
 페이스북 javascript api로 받은 값을 검증한다.
 
@@ -17,3 +17,12 @@ result : 결과 (true/false)
 accessToken : 액세스 토큰 (API)
 
 userId : 유저 아이디 (API)
+
+
+# APP - /api/app/v1
+
+## 1. 카드 생성 - /users/{userId}/cardpacks [POST]
+
+## 1. 카드 리스트 가져오기 - /users/{userId}/cardpacks
+
+## 1. 카드 팩 정보 가져오기- /users/{userId}/cardpacks/{cardpackId}
