@@ -23,6 +23,6 @@ userId : 유저 아이디 (API)
 
 ## 1. 카드 생성 - /users/{userId}/cardpacks [POST]
 
-## 1. 카드 리스트 가져오기 - /users/{userId}/cardpacks
+## 1. 카드 리스트 가져오기 - /users/{userId}/cardpacks [GET]
 
-## 1. 카드 팩 정보 가져오기- /users/{userId}/cardpacks/{cardpackId}
+## 1. 카드 팩 정보 가져오기- /users/{userId}/cardpacks/{cardpackId} [GET]
