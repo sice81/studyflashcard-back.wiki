@@ -69,10 +69,6 @@ cardpackId : 카드팩ID
 ### Response Body (JSON)
 ```
 {
-"cardpackName": "name",
-  "cards": [
-    "front": "<h1>문제?</h1>",
-    "back": "<p>답</p>"
-  ]
+"s3Url": "https://dev-geniusflashcard-doc...s3.amazonaws.com/..."
 }
 ```
