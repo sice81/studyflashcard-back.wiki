@@ -70,6 +70,7 @@ cardpackId : 카드팩ID
 ### Response Body (JSON)
 ```
 {
+"docVer": "1.0",
 "s3Url": "https://dev-geniusflashcard-doc...s3.amazonaws.com/..."
 }
 ```
