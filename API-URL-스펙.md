@@ -65,7 +65,7 @@ cardpackId : 카드팩ID
 ]
 ```
 
-## 1. 카드 팩 정보 가져오기- /users/{userId}/cardpacks/{cardpackId} [GET]
+## 1. 카드팩 문서 정보 가져오기- /users/{userId}/cardpacks/{cardpackId}/doc [GET]
 
 ### Response Body (JSON)
 ```
