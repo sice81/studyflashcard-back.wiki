@@ -55,11 +55,12 @@ cardpackId : 카드팩ID
 ```
 [
 {
-"cardpackName": "name",
-  "cards": [
-    "front": "<h1>문제?</h1>",
-    "back": "<p>답</p>"
-  ]
+"cardpackId": "35",
+"cardpackCategoryId": "computer",
+"cardpackName": "자바 제1장",
+"createdDate": 1437883292946,
+"ownerUserId": "fb-97427382738472",
+"s3Key": "LCL/201507/d28764af-7363-43b3-bdc7-f7a876beb7ab"
 }
 ]
 ```
