@@ -86,3 +86,14 @@ cardpackId : 카드팩ID
 "current": "7dc372f43f71482e"
 }
 ```
+
+## 1. 카드팩 학습정보 저장 - /users/{userId}/cardpacks/{cardpackId}/status [POST]
+
+### Request Body (JSON)
+```
+{
+"rights": ["d95a01a655205434", "49b8ffc61f5ba178"],
+"wrongs": ["7dc372f43f71482e"], 
+"current": "7dc372f43f71482e"
+}
+```
