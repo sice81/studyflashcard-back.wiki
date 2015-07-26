@@ -87,7 +87,7 @@ cardpackId : 카드팩ID
 }
 ```
 
-## 1. 카드팩 학습정보 저장 - /users/{userId}/cardpacks/{cardpackId}/status [POST]
+## 1. 카드팩 학습정보 저장 - /users/{userId}/cardpacks/{cardpackId}/status [PUT]
 
 ### Request Body (JSON)
 ```
