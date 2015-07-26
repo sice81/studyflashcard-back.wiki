@@ -74,3 +74,15 @@ cardpackId : 카드팩ID
 "s3Url": "https://dev-geniusflashcard-doc...s3.amazonaws.com/..."
 }
 ```
+
+
+## 1. 카드팩 학습정보 가져오기 - /users/{userId}/cardpacks/{cardpackId}/status [GET]
+
+### Response Body (JSON)
+```
+{
+"rights": ["d95a01a655205434", "49b8ffc61f5ba178"],
+"wrongs": ["7dc372f43f71482e"], 
+"current": "7dc372f43f71482e"
+}
+```
