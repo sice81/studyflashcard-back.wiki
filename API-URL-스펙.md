@@ -103,6 +103,7 @@ cardpackId : 카드팩ID
 ### Response Body (JSON)
 ```
 {
+"cardpackName": "자바 제7장 오버라이드", // 카드팩명
 "ownerUserId": "fb-1872812", // 소유유저ID
 "cardCnt": 100, // 카드개수
 "inStudyUserCnt": 12, // 학습중인 유저수
