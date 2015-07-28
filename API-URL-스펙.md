@@ -49,7 +49,7 @@ docData : 문서 데이터 (JSON 문자열)
 cardpackId : 카드팩ID
 ```
 
-## 1. 카드팩 리스트 가져오기 - /users/{userId}/cardpacks [GET]
+## 1. 유저 카드팩 리스트 가져오기 - /users/{userId}/cardpacks [GET]
 
 ### Response Body (JSON)
 ```
@@ -65,7 +65,7 @@ cardpackId : 카드팩ID
 ]
 ```
 
-## 1. 카드팩 문서 정보 가져오기- /users/{userId}/cardpacks/{cardpackId}/doc [GET]
+## 1. 유저 카드팩 문서 정보 가져오기- /users/{userId}/cardpacks/{cardpackId}/doc [GET]
 
 ### Response Body (JSON)
 ```
@@ -76,7 +76,7 @@ cardpackId : 카드팩ID
 ```
 
 
-## 1. 카드팩 학습정보 가져오기 - /users/{userId}/cardpacks/{cardpackId}/status [GET]
+## 1. 유저 카드팩 학습정보 가져오기 - /users/{userId}/cardpacks/{cardpackId}/status [GET]
 
 ### Response Body (JSON)
 ```
@@ -95,5 +95,18 @@ cardpackId : 카드팩ID
 "rights": ["d95a01a655205434", "49b8ffc61f5ba178"],
 "wrongs": ["7dc372f43f71482e"], 
 "current": "7dc372f43f71482e"
+}
+```
+
+## 1. 카드팩 정보 가져오기 - /cardpacks/{cardpackId} [GET]
+
+### Response Body (JSON)
+```
+{
+"owerUserId": "fb-1872812", // 소유유저ID
+"cardCnt": 100, // 카드개수
+"inStudyUserCnt": 12, // 학습중인 유저수
+"completeStudyUserCnt": 10, // 학습완료한 유저수
+"accessCd": "public" // 카드팩 공개코드
 }
 ```
