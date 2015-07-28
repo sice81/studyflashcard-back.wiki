@@ -103,7 +103,7 @@ cardpackId : 카드팩ID
 ### Response Body (JSON)
 ```
 {
-"owerUserId": "fb-1872812", // 소유유저ID
+"ownerUserId": "fb-1872812", // 소유유저ID
 "cardCnt": 100, // 카드개수
 "inStudyUserCnt": 12, // 학습중인 유저수
 "completeStudyUserCnt": 10, // 학습완료한 유저수
