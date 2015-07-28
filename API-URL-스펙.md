@@ -65,17 +65,6 @@ cardpackId : 카드팩ID
 ]
 ```
 
-## 1. 유저 카드팩 문서 정보 가져오기- /users/{userId}/cardpacks/{cardpackId}/doc [GET]
-
-### Response Body (JSON)
-```
-{
-"docVer": "1.0",
-"s3Url": "https://dev-geniusflashcard-doc...s3.amazonaws.com/..."
-}
-```
-
-
 ## 1. 유저 카드팩 학습정보 가져오기 - /users/{userId}/cardpacks/{cardpackId}/status [GET]
 
 ### Response Body (JSON)
@@ -109,5 +98,15 @@ cardpackId : 카드팩ID
 "inStudyUserCnt": 12, // 학습중인 유저수
 "completeStudyUserCnt": 10, // 학습완료한 유저수
 "accessCd": "public" // 카드팩 공개코드
+}
+```
+
+## 1. 카드팩 문서 정보 가져오기- /cardpacks/{cardpackId}/doc [GET]
+
+### Response Body (JSON)
+```
+{
+"docVer": "1.0",
+"s3Url": "https://dev-geniusflashcard-doc...s3.amazonaws.com/..."
 }
 ```
