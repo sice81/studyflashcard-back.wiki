@@ -81,13 +81,13 @@ type : hour시간별, day일별, month월별 생략시 일별 집계(현재 일�
 ### Response Body (JSON)
 ```
 [
-  {"date" : "20150723", "data": {"wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3}},
-  {"date" : "20150724", "data": {"wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3}},
-  {"date" : "20150725", "data": {"wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3}},
-  {"date" : "20150726", "data": {"wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3}},
-  {"date" : "20150727", "data": {"wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3}},
-  {"date" : "20150728", "data": {"wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3}},
-  {"date" : "20150729", "data": {"wrongCnt": 5, "rightCnt": 10, "backViewCnt": 15}}
+  {"date" : "20150723", "wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3},
+  {"date" : "20150724", "wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3},
+  {"date" : "20150725", "wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3},
+  {"date" : "20150726", "wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3},
+  {"date" : "20150727", "wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3},
+  {"date" : "20150728", "wrongCnt": 1, "rightCnt": 2, "backViewCnt": 3},
+  {"date" : "20150729", "wrongCnt": 5, "rightCnt": 10, "backViewCnt": 15}
 ]
 ```
 
