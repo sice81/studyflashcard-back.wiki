@@ -65,7 +65,7 @@ cardpackId : 카드팩ID
 ]
 ```
 
-## 1. 유저 학습행동집계 가져오기 - /users/{userId}/studyActLog/statistics [GET]
+## 1. 유저 학습행동집계 가져오기 - /users/{userId}/studyAct/statistics [GET]
 
 메모라이즈 플레이어를 통해 얻은 맞음 클릭수(rightCnt), 틀림 클릭수(wrongCnt), 카드 후면 본 횟수(backViewCnt)를 일별로 집계한다. 통계된 데이터는 30분간 서버에서 캐시한다.
 시작일과 종료일이 생략될 경우 최근 7일간을 자동으로 산정하여 응답한다.
