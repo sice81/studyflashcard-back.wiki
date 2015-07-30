@@ -99,6 +99,7 @@ studyStatus : [IN_STUDY|END|COMPLETE] - 기본 IN_STUDY
 ```
 
 ### Response Body (JSON)
+```
 [
 {
 "cardpackId": 2,
@@ -108,6 +109,7 @@ studyStatus : [IN_STUDY|END|COMPLETE] - 기본 IN_STUDY
 "studyStatus": "[IN_STUDY|END|COMPLETE]"
 }
 ]
+```
 
 ## 1. 유저 카드팩 학습상태 가져오기 - /users/{userId}/cardpacks/{cardpackId}/studystatus [GET]
 
