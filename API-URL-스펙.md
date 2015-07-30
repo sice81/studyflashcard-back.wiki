@@ -91,7 +91,25 @@ type : hour시간별, day일별, month월별 생략시 일별 집계(현재 일�
 ]
 ```
 
-## 1. 유저 카드팩 학습상태 가져오기 - /users/{userId}/cardpacks/{cardpackId}/status [GET]
+## 1. 유저 학습상태 목록 가져오기 - /users/{userId}/studystatus [GET]
+
+### Request Param
+```
+studyStatus : [IN_STUDY|END|COMPLETE] - 기본 IN_STUDY
+```
+
+### Response Body (JSON)
+[
+{
+"cardpackId": 2,
+"cardpackName": "자바 제7장 정리",
+"rightCnt": 0,
+"wrongs": 1,
+"studyStatus": "[IN_STUDY|END|COMPLETE]"
+}
+]
+
+## 1. 유저 카드팩 학습상태 가져오기 - /users/{userId}/cardpacks/{cardpackId}/studystatus [GET]
 
 ### Response Body (JSON)
 ```
@@ -102,7 +120,7 @@ type : hour시간별, day일별, month월별 생략시 일별 집계(현재 일�
 }
 ```
 
-## 1. 카드팩 학습상태 저장 - /users/{userId}/cardpacks/{cardpackId}/status [PUT]
+## 1. 카드팩 학습상태 저장 - /users/{userId}/cardpacks/{cardpackId}/studystatus [PUT]
 
 ### Request Body (JSON)
 ```
